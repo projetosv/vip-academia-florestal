@@ -1,0 +1,19 @@
+details {
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid white;
+  border-radius: 8px;
+  background-color: #222;
+  cursor: pointer;
+}
+
+summary {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+}
+
+details p {
+  margin: 5px 0;
+  color: #ddd;
+}
